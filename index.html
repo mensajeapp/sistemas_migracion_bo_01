@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<!-- saved from url=(0076)https://sistemas.migracion.gob.bo:8513/verificarInv/ed9/U0NEMjIwNDkyLUVEOQ== -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- CSS de Bootstrap -->
+  <link href="bootstrap.min.css" rel="stylesheet">
+  <!-- JS de Bootstrap (y sus dependencias) -->
+  <script src="popper.min.js.descarga"></script>
+  <script src="bootstrap.min.js.descarga"></script>
+  <title>DIGEMIG-BOLIVIA</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f1ec;
+      color: #ffffff;
+      padding-top: 120px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .logo {
+      max-width: 150px;
+    }
+
+    .header {
+      background-color: #d8bfb3;
+      color: #333;
+      padding: 15px 20px;
+      font-size: 24px;
+      font-weight: bold;
+      border-radius: 10px 10px 0 0;
+    }
+
+    .content {
+      background-color: #ffffff;
+      padding: 20px;
+      font-size: 18px;
+      text-align: center;
+      color: #333;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      font-size: 20px;
+      font-weight: bold;
+      color: white;
+      background-color: #b89f91;
+      border-radius: 50px;
+      text-decoration: none;
+      border: 3px solid #e3d4c1;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #a08a74;
+    }
+
+    /* Estilos del Navbar actualizados */
+    .navbar {
+      padding: 0;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+      transition: all 0.3s ease;
+      z-index: 1000;
+      background-color: #ffffff8a;
+      height: 100px;
+      width: 100%;
+    }
+
+    .navbar.scrolled {
+      height: 80px;
+    }
+
+    .navbar-logos {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      height: 100%;
+      padding: 10px 0;
+    }
+
+    .navbar-logo {
+      height: 80px;
+      width: auto;
+      transition: all 0.3s ease;
+      max-width: 100%;
+      object-fit: contain;
+    }
+
+    .navbar.scrolled .navbar-logo {
+      height: 60px;
+    }
+
+    /* Estilos del Footer */
+    .site-footer {
+      background: #cc9a59;
+      color: rgb(255, 255, 255);
+      padding: 2rem 0;
+      margin-top: auto;
+      width: 100%;
+    }
+
+    .footer-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .social-links {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 2.5rem;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .social-icon {
+      color: #ffffff;
+      transition: all 0.3s ease;
+      padding: 0.6rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .social-icon:hover {
+      color: #e2a3b5;
+      transform: translateY(-2px);
+    }
+
+    .separator {
+      height: 1px;
+      background: rgba(255, 255, 255, 0.1);
+      width: 100%;
+      margin: 0.5rem 0;
+    }
+
+    .footer-info {
+      text-align: center;
+      width: 100%;
+    }
+
+    .contact-legal {
+      margin-bottom: 1rem;
+    }
+
+    .contact-legal p {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin: 0;
+    }
+
+    .contact-legal a {
+      color: #ffffff;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .contact-legal a:hover {
+      color: #e2a3b5;
+    }
+
+    .divider {
+      color: rgba(255, 255, 255, 0.1);
+    }
+
+    .copyright {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+
+    .copyright p {
+      margin: 0;
+    }
+
+    /* Media Queries actualizados */
+    @media (max-width: 1024px) {
+      .navbar {
+        height: 90px;
+      }
+
+      .navbar-logo {
+        height: 70px;
+      }
+
+      .navbar.scrolled .navbar-logo {
+        height: 50px;
+      }
+
+      .social-icons {
+        gap: 2rem;
+      }
+
+      .social-icon svg {
+        width: 28px;
+        height: 28px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding-top: 90px;
+      }
+
+      .navbar {
+        height: 80px;
+      }
+
+      .navbar-logo {
+        height: 60px;
+      }
+
+      .navbar.scrolled .navbar-logo {
+        height: 45px;
+      }
+
+      .navbar-logos {
+        gap: 20px;
+      }
+
+      .site-footer {
+        padding: 1.5rem 0;
+      }
+
+      .social-icons {
+        gap: 1.5rem;
+      }
+
+      .social-icon svg {
+        width: 24px;
+        height: 24px;
+      }
+
+      .contact-legal p {
+        font-size: 0.9rem;
+      }
+
+      .copyright p {
+        font-size: 0.8rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding-top: 70px;
+      }
+
+      .navbar {
+        height: 70px;
+      }
+
+      .navbar-logo {
+        height: 50px;
+      }
+
+      .navbar.scrolled .navbar-logo {
+        height: 40px;
+      }
+
+      .navbar-logos {
+        gap: 15px;
+        padding: 5px 0;
+      }
+
+      .site-footer {
+        padding: 1rem 0;
+      }
+
+      .social-icons {
+        gap: 1rem;
+      }
+
+      .social-icon {
+        padding: 0.4rem;
+      }
+
+      .social-icon svg {
+        width: 20px;
+        height: 20px;
+      }
+
+      .contact-legal p {
+        font-size: 0.8rem;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+
+      .divider {
+        display: none;
+      }
+
+      .copyright p {
+        font-size: 0.75rem;
+        padding: 0 1rem;
+      }
+
+      .footer-content {
+        gap: 1rem;
+      }
+    }
+
+    @media (max-width: 320px) {
+      body {
+        padding-top: 60px;
+      }
+
+      .navbar {
+        height: 60px;
+      }
+
+      .navbar-logo {
+        height: 40px;
+      }
+
+      .navbar.scrolled .navbar-logo {
+        height: 35px;
+      }
+
+      .social-icons {
+        gap: 0.8rem;
+      }
+
+      .social-icon svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      .contact-legal p {
+        font-size: 0.75rem;
+      }
+
+      .copyright p {
+        font-size: 0.7rem;
+      }
+    }
+    .logo-left, .logo-right {
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  transition: all 0.3s ease;
+}
+.logo-left {
+  height: 100px !important; /Logo izquierdo ms grande
+
+  .scrolled & {
+    height: 60px !important;
+  }
+}
+.logo-right {
+  height: 70px;
+
+  .scrolled & {
+    height: 50px;
+  }
+}
+
+.right-container {
+  grid-column: 3;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1rem;
+}
+.triple-line {
+  width: 100%;
+  height: 6px; /* grosor de la línea */
+  background: linear-gradient(to right,
+    #7a0e09 33.33%,   /* color 1 */
+    #fdbd38 33.33% 66.66%,  /* color 2 */
+    #034626 66.66%    /* color 3 */
+  );
+}
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top scrolled">
+    <div class="container-fluid">
+      <div class="navbar-logos w-100">
+        <img class="logo-left" src="Banner-izquierda.png" alt="Logo Bolivia">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+        <img class="logo-right" src="logo-derecho.png" alt="Logo Bolivia">       
+      </div>
+  
+    </div>  
+
+  </nav>
+      <div class="triple-line"></div>
+  <!-- Contenido Original -->
+  <table width="100%" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse: collapse; background-color: #f4f1ec;">
+    <tbody>
+      <tr>
+        <td align="center">
+          <!-- Contenedor principal -->
+          <table width="600" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse: collapse; background-color: #f4f1ec; width: 100%; max-width: 600px;">
+          </table>
+
+          <!-- Cabecera -->
+          <table width="600" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse: collapse; background-color: #d8bfb3; width: 100%; max-width: 600px;">
+            <!-- <tr>
+              <td align="center" style="padding: 15px;">
+                <h1 style="margin: 0; font-size: 28px; font-weight: bold; color: #333; font-family: 'Arial Black', sans-serif;">
+                  Dirección General de Migración
+                </h1>
+              </td>
+            </tr>
+          </table> -->
+
+            <!-- Botón principal 
+          <table width="600" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse: collapse; background-color: #91b89b; width: 100%; max-width: 600px;">
+            <tr>
+              <td align="center" style="padding: 20px;">
+                <a href="#" class="btn">
+                  TRÁMITE VERIFICADO
+                </a>
+              </td>
+            </tr>
+          </table> -->
+
+            <!-- Contenido dinámico -->
+            </table><table width="600" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse: collapse; background-color: #ffffff; background-image: repeating-linear-gradient(45deg, rgba(192, 192, 192, 0.2) 0px, rgba(192, 192, 192, 0.2) 1px, transparent 1px, transparent 10px); width: 100%; max-width: 600px;">
+              <tbody><tr>
+                <td align="left" style="padding: 20px; color: #333;">
+                  
+
+
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link href="bootstrap.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #1B3B6A;
+            --secondary-color: #D32F2F;
+            --text-color: #333333;
+            --light-bg: #F5F7FA;
+            --border-color: #E0E0E0;
+        }
+
+        body {
+            background-color: var(--light-bg);
+        }
+
+        /* Mantenemos los estilos originales del lado izquierdo */
+        .vertical-parallax-wrapper {
+            position: sticky;
+            top: 0;
+            height: 100%;
+            overflow: hidden;
+            background-color: #f5f5f5;
+            max-height: 100%;
+        }
+
+        .vertical-parallax-container {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .scroll-container {
+            position: absolute;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .image-track {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+        }
+
+        .image-track.clone {
+            position: absolute;
+            top: 100%;
+        }
+
+        .parallax-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Estilos mejorados para el lado derecho */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 15px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border: none;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(27, 59, 106, 0.1);
+            margin-bottom: 20px;
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(27, 59, 106, 0.15);
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .info-box {
+            background-color: #ffffff;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 15px;
+            margin-bottom: 12px;
+            transition: all 0.2s ease;
+        }
+
+        .info-box:hover {
+            border-color: var(--primary-color);
+        }
+
+        .info-box h3 {
+            margin: 0;
+            font-size: 14px;
+            color: var(--primary-color);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .info-box p {
+            margin: 8px 0 0;
+            font-size: 15px;
+            color: var(--text-color);
+        }
+
+        /* Status badges */
+        .status-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .status-active {
+            background-color: #E8F5E9;
+            color: #2E7D32;
+        }
+
+        .status-expired {
+            background-color: #FFEBEE;
+            color: #D32F2F;
+        }
+
+        .status-cancelled {
+            background-color: #FFEBEE;
+            color: var(--secondary-color);
+        }
+
+        /* Estructura del contenedor principal */
+        .container-fluid {
+            padding-left: 0;
+            padding-right: 0;
+            width: 100%;
+        }
+
+        .col-3 {
+            padding-left: 0;
+            padding-right: 0;
+            max-height: 100%;
+            overflow: hidden;
+        }
+
+        .col-9 {
+            padding: 20px;
+            background-color: var(--light-bg);
+        }
+
+        /* Header de la página */
+        .page-header {
+            background-color: #43a131;
+            padding: 15px;
+            margin-bottom: 20px;
+            color: white;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 22px;
+            margin: 0;
+        }
+
+    </style>
+
+
+
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Columna izquierda con parallax (sin cambios) -->
+            <div class="col-3">
+                <div class="vertical-parallax-wrapper" style="height: 1472px;">
+                    <div class="vertical-parallax-container">
+                        <div class="scroll-container" style="transform: translateY(-261px);">
+                            <div class="image-track">
+                                <img src="imagen1.png" class="parallax-image">
+                                <img src="imagen2.png" class="parallax-image">
+                                <img src="imagen3.png" class="parallax-image">
+                                <img src="imagen4.png" class="parallax-image">
+                                <img src="imagen5.png" class="parallax-image">
+                                <img src="imagen6.png" class="parallax-image">
+                                <img src="imagen7.png" class="parallax-image">
+                                <img src="imagen8.png" class="parallax-image">
+                                <img src="imagen9.png" class="parallax-image">
+                                <img src="imagen10.png" class="parallax-image">
+                                <img src="imagen11.png" class="parallax-image">
+                                <img src="imagen12.png" class="parallax-image">
+                                <img src="imagen13.png" class="parallax-image">
+                                <img src="imagen14.png" class="parallax-image">
+                                <img src="imagen15.png" class="parallax-image">
+                                <img src="imagen16.png" class="parallax-image">
+                                <img src="imagen17.png" class="parallax-image">
+                                <img src="imagen18.png" class="parallax-image">
+                                <img src="imagen19.png" class="parallax-image">
+                                <img src="imagen20.png" class="parallax-image">
+                                <img src="imagen21.png" class="parallax-image">
+                                <img src="imagen22.png" class="parallax-image">
+                                <img src="imagen23.png" class="parallax-image">
+                                <img src="imagen24.png" class="parallax-image">
+                                <img src="imagen25.png" class="parallax-image">
+                            </div>
+                            <div class="image-track clone">
+                                <img src="imagen1.png" class="parallax-image">
+                                <img src="imagen2.png" class="parallax-image">
+                                <img src="imagen3.png" class="parallax-image">
+                                <img src="imagen4.png" class="parallax-image">
+                                <img src="imagen5.png" class="parallax-image">
+                                <img src="imagen6.png" class="parallax-image">
+                                <img src="imagen7.png" class="parallax-image">
+                                <img src="imagen8.png" class="parallax-image">
+                                <img src="imagen9.png" class="parallax-image">
+                                <img src="imagen10.png" class="parallax-image">
+                                <img src="imagen11.png" class="parallax-image">
+                                <img src="imagen12.png" class="parallax-image">
+                                <img src="imagen13.png" class="parallax-image">
+                                <img src="imagen14.png" class="parallax-image">
+                                <img src="imagen15.png" class="parallax-image">
+                                <img src="imagen16.png" class="parallax-image">
+                                <img src="imagen17.png" class="parallax-image">
+                                <img src="imagen18.png" class="parallax-image">
+                                <img src="imagen19.png" class="parallax-image">
+                                <img src="imagen20.png" class="parallax-image">
+                                <img src="imagen21.png" class="parallax-image">
+                                <img src="imagen22.png" class="parallax-image">
+                                <img src="imagen23.png" class="parallax-image">
+                                <img src="imagen24.png" class="parallax-image">
+                                <img src="imagen25.png" class="parallax-image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna derecha con el contenido mejorado -->
+            <div class="col-9">
+                <div class="page-header">
+                    <h1>TRÁMITE VERIFICADO</h1>
+                </div>
+                <div class="container">
+                    <div class="card">
+                        <div class="card-body">
+                            <div class="info-box">
+                                <h3>Código inicio</h3>
+                                <p>SCD220499-ED9</p>
+                            </div>
+
+                            <div class="info-box">
+                                <h3>Código registro</h3>
+                                <p>17592/26</p>
+                            </div>
+
+                            <div class="info-box">
+                                <h3>Nombre/s y Apellido/s del/la Solicitante </h3>
+                                <p>PEDRO GUILARTE RUBIO</p>
+                            </div>
+
+                            <div class="info-box">
+                                <h3>Nro. Documento del/la Solicitante</h3>
+                                <p>E-17966303</p>
+                            </div>
+
+                            <div class="info-box">
+                                <h3>Nacionalidad</h3>
+                                <p>CUBA</p>
+                            </div>
+
+                            <div class="info-box">
+                                <h3>Trámite</h3>
+                                <p>INVITACIÓN A PERSONAS EXTRANJERAS PARA LA EMISIÓN DE VISA DE INGRESO POR TURISMO O VISITA</p>
+                            </div>
+
+                          
+
+                         
+
+
+                            <div class="info-box">
+                                <h3>Fecha de Invitación</h3>
+                                <p>
+                                    <span class="status-badge status-active"></span>
+                                </p>
+                            </div>
+
+                            <div class="info-box">
+                                <h3>TIPO DE CARTA</h3>
+                                <p>AUTORIZACIÓN DE INVITACIÓN</p>
+                            </div>
+
+                            <div class="info-box">
+                                <h3>Nombre/s y Apellido/s del/la Invitado/a</h3>
+                                <p>PEDRO YUNIER SABLÓN BALBONA</p>
+                            </div>
+
+                            <div class="info-box">
+                                <h3>Nacionalidad del/la Invitado/a</h3>
+                                <p>CUBA</p>
+                            </div>
+
+                            <div class="info-box">
+                                <h3>Documento del/la Invitado/a</h3>
+                                <p>PASAPORTE - P939785</p>
+                            </div>
+
+                          
+
+                               <div class="info-box">
+                                <h3>Usuario del Proceso</h3>
+                                <p>TERESA DEL CARMEN MIRANDA OSSIO </p>
+                            </div>
+                               <div class="info-box">
+                                <h3>Usuario de la Inspección Ocular</h3>
+                                <p> No encontrado</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="bootstrap.bundle.min.js.descarga"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const mainContent = document.querySelector('.col-9');
+            const parallaxWrapper = document.querySelector('.vertical-parallax-wrapper');
+            const scrollContainer = document.querySelector('.scroll-container');
+            const imageTrack = document.querySelector('.image-track');
+
+            let scrollPos = 0;
+            let animationId = null;
+            let isAnimating = true;
+
+            function adjustHeights() {
+                const contentHeight = mainContent.offsetHeight;
+                parallaxWrapper.style.height = `${contentHeight}px`;
+
+                if (animationId) {
+                    cancelAnimationFrame(animationId);
+                }
+                scrollPos = 0;
+                if (isAnimating) {
+                    animate();
+                }
+            }
+
+            function animate() {
+                if (!isAnimating) return;
+
+                scrollPos += 0.5;
+                const trackHeight = imageTrack.offsetHeight;
+
+                if (scrollPos >= trackHeight) {
+                    scrollPos = 0;
+                }
+
+                scrollContainer.style.transform = `translateY(-${scrollPos}px)`;
+                animationId = requestAnimationFrame(animate);
+            }
+
+            window.addEventListener('load', adjustHeights);
+            window.addEventListener('resize', adjustHeights);
+
+            document.addEventListener('visibilitychange', function () {
+                isAnimating = !document.hidden;
+                if (isAnimating) {
+                    animate();
+                } else {
+                    cancelAnimationFrame(animationId);
+                }
+            });
+
+            animate();
+        });
+    </script>
+
+
+
+                </td>
+              </tr>
+            </tbody></table>
+
+            <!-- Nota final 
+          <table width="600" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse: collapse; background-color: #d8bfb3; width: 100%; max-width: 600px;">
+            <tr>
+              <td align="center" style="padding: 10px;">
+                <span style="color: #f1f1f1; font-size: 14px;">
+                  Este mensaje se genera automáticamente, por favor no responda al mismo.
+                </span>
+              </td>
+            </tr>
+          </table> 
+        </td>
+      </tr>
+    </tbody>
+  </table> 
+
+  <!-- Footer -->
+            <footer class="site-footer">
+              <div class="footer-container">
+                <div class="footer-content">
+                  <div class="social-links">
+                    <div class="social-icons">
+                      <!-- Facebook -->
+                      <a href="https://www.facebook.com/DIGEMIG" class="social-icon" aria-label="Facebook - Dirección General de Migración – Bolivia" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                      </a>
+                      <!-- Instagram -->
+                      <a href="https://www.instagram.com/migracionbol/" class="social-icon" aria-label="Instagram - Migración Bolivia" target="_blank" rel="noopener noreferrer">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                          <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                          <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                        </svg>
+                      </a>
+                      <!-- X (Twitter) -->
+                      <a href="https://x.com/MIGRACION_BOL" class="social-icon" aria-label="X - Dirección General de Migración Bolivia" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M4 4l7.2 9.3L4 20h3.3l5-5.2 4 5.2H20l-7.5-9.7L19.5 4h-3.3l-4.7 4.9l-3.8-4.9H4zm3.8 2.3h2.5l7.5 9.7l-2.5 3.1l-7.5-9.7v-3.1z"></path>
+                        </svg>
+                      </a>
+                      <!-- TikTok -->
+                      <a href="https://www.tiktok.com/@migracionbolivia" class="social-icon" aria-label="TikTok - Migración Bolivia" target="_blank" rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M9 12a4 4 0 1 0 4 4V8a5 5 0 0 0 5 5"></path>
+                          <path d="M16 8a4 4 0 0 0 4 4V8"></path>
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                  <div class="separator"></div>
+                  <div class="footer-info">
+                    <div class="contact-legal">
+                      <p>
+                        <a href="mailto:comunicacion@migracion.gob.bo">comunicacion@migracion.gob.bo</a>
+                        <span class="divider">|</span>
+                        <a href="https://sistemas.migracion.gob.bo:8513/" class="legal-link">Aviso Legal</a>
+                      </p>
+                    </div>
+                    <div class="copyright">
+                      <p>©
+                        <script>document.write(new Date().getFullYear())</script>2026 Dirección General de Migración
+                        Bolivia. Todos los derechos reservados.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </footer>
+
+            <!-- Script para el navbar -->
+            <script>
+              document.addEventListener('DOMContentLoaded', function () {
+                window.addEventListener('scroll', function () {
+                  const navbar = document.querySelector('.navbar');
+                  if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                  } else {
+                    navbar.classList.remove('scrolled');
+                  }
+                });
+              });
+            </script>
+
+
+</td></tr></tbody></table></body></html>
